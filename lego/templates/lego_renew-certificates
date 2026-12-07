@@ -44,7 +44,7 @@ APPS="apache2 nginx"
 {% if (lego_mail_state == True) %}
 MAIL_FROM_ADDRESS='{{lego_mail_from_address}}'
 MAIL_TO_ADDRESS='{% for item in lego_mail_to_address %}{{item}}{% if not loop.last %},{% endif %}{% endfor %}'
-MAIL_SUBJECT='lego: Discard Blocks - Error ({{ansible_hostname}})'
+MAIL_SUBJECT='lego: Renew Certificates - Error ({{ansible_hostname}})'
 {% endif %}
 
 # Functions

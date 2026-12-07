@@ -79,7 +79,7 @@ consult the following sections.
 
 `lego_domains`
 
-    Description: Define the 'lego_mail_to_address' option.
+    Description: Define the 'lego_domains' option.
     Required   : False
     Value      : Arbitrary
     Type       : Array
@@ -98,28 +98,9 @@ consult the following sections.
     Options    :
       Examples: 'user@domain.tld' | 'admin@example.com'
 
-`fstrim_prometheus_state`
+`lego_renew_certificates_day`
 
-    Description: Control the 'fstrim_prometheus_state' option.
-    Required   : False
-    Value      : Predetermined
-    Type       : Boolean
-    Default    : False
-    Options    : True | False
-
-`fstrim_prometheus_textfile_collector`
-
-    Description: Define the 'fstrim_prometheus_textfile_collector' option.
-    Required   : False
-    Value      : Arbitrary
-    Type       : String
-    Default    : '/var/local/node_exporter/textfile_collector'
-    Options    :
-      Examples: '/var/local/node_exporter/textfile_collector'
-
-`lego_discard_blocks_day`
-
-    Description: Define the 'lego_discard_blocks_day' option.
+    Description: Define the 'lego_renew_certificates_day' option.
     Required   : False
     Value      : Arbitrary
     Type       : Integer, String
@@ -127,9 +108,9 @@ consult the following sections.
     Options    :
       Examples: '1' | '*/2'
 
-`lego_discard_blocks_hour`
+`lego_renew_certificates_hour`
 
-    Description: Define the 'lego_discard_blocks_hour' option.
+    Description: Define the 'lego_renew_certificates_hour' option.
     Required   : False
     Value      : Arbitrary
     Type       : Integer, String
@@ -137,9 +118,9 @@ consult the following sections.
     Options    :
       Examples: '5' | '*/6'
 
-`lego_discard_blocks_minute`
+`lego_renew_certificates_minute`
 
-    Description: Define the 'lego_discard_blocks_minute' option.
+    Description: Define the 'lego_renew_certificates_minute' option.
     Required   : False
     Value      : Arbitrary
     Type       : Integer, String
@@ -147,9 +128,9 @@ consult the following sections.
     Options    :
       Examples: '42' | '*/30'
 
-`lego_discard_blocks_month`
+`lego_renew_certificates_month`
 
-    Description: Define the 'lego_discard_blocks_month' option.
+    Description: Define the 'lego_renew_certificates_month' option.
     Required   : False
     Value      : Arbitrary
     Type       : Integer, String
@@ -157,9 +138,9 @@ consult the following sections.
     Options    :
       Examples: '10' | '*/1'
 
-`lego_discard_blocks_weekday`
+`lego_renew_certificates_weekday`
 
-    Description: Define the 'lego_discard_blocks_weekday' option.
+    Description: Define the 'lego_renew_certificates_weekday' option.
     Required   : False
     Value      : Arbitrary
     Type       : Integer, String
@@ -232,7 +213,7 @@ consult the following sections.
     Required   : False
     Value      : Arbitrary
     Type       : String
-    Default    : '5.7.0'
+    Default    : '5.9.0'
     Options    :
       Examples: '4.22.0' | '4.22.1'
 

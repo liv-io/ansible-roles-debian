@@ -10,6 +10,18 @@ The headers are:
 - enhancements
 - features
 
+## 5.9.0-1 (2026-12-07)
+
+### Bugs
+
+- Correct mail subject
+- Correct node_exporter textfile_collector path
+- Multiple documentation corrections
+
+### Features
+
+- Update lego to version 5.9.0
+
 ## 5.7.0-1 (2026-11-22)
 
 ### Features
