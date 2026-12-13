@@ -21,6 +21,7 @@ TOUCH=$(${WHICH} touch) || { echo "Error: Command 'touch' not found."; exit 127;
 WHOAMI=$(${WHICH} whoami) || { echo "Error: Command 'whoami' not found."; exit 127; }
 
 LEGO=$(${WHICH} lego) || { echo "Error: Command 'lego' not found."; exit 127; }
+SYSTEMCTL=$(${WHICH} systemctl) || { echo "Error: Command 'systemctl' not found."; exit 127; }
 
 {% if (lego_mail_state == True) %}
 MAILX=$(${WHICH} mailx) || { echo "Error: Command 'mailx' not found."; exit 127; }
@@ -197,7 +198,7 @@ renew_certificates() {
 reload_apps() {
     if [ -n "${DOMAINS}" ]; then
         for app in ${APPS} ; do
-            systemctl is-active ${app}.service >/dev/null 2>&1 && systemctl reload ${app}.service || true
+            ${SYSTEMCTL} is-active ${app}.service >/dev/null 2>&1 && ${SYSTEMCTL} reload ${app}.service || true
         done
     fi
 }
