@@ -10,6 +10,12 @@ The headers are:
 - enhancements
 - features
 
+## 5.9.0-2 (2026-12-13)
+
+### Enhancements
+
+- Use environment variable for `systemctl` command
+
 ## 5.9.0-1 (2026-12-07)
 
 ### Bugs
