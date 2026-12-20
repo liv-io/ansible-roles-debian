@@ -10,6 +10,12 @@ The headers are:
 - enhancements
 - features
 
+## 3.15.0 (2026-12-20)
+
+### Features
+
+- Update shfmt to version 3.15.0
+
 ## 3.14.0 (2026-08-31)
 
 ### Features
