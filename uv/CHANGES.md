@@ -10,6 +10,12 @@ The headers are:
 - enhancements
 - features
 
+## 0.14.0-1 (2026-12-20)
+
+### Features
+
+- Update uv to version 0.14.0
+
 ## 0.13.6-1 (2026-10-29)
 
 ### Features
