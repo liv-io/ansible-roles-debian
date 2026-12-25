@@ -10,7 +10,13 @@ The headers are:
 - enhancements
 - features
 
-## 3.0.1 (2026-05-26)
+## 3.0.3 (2026-12-25)
+
+### Bugs
+
+- Fix `monit` check
+
+## 3.0.2 (2026-05-26)
 
 ### Enhancements
 
